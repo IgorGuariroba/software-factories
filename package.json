@@ -18,10 +18,10 @@
     "lint:boundaries": "depcruise src/packages"
   },
   "dependencies": {
-    "@earendil-works/chord": "^1.5.0",
+    "@earendil-works/chord": "^1.9.1",
     "@earendil-works/pi-ai": "^1.5.0",
     "@earendil-works/pi-coding-agent": "^1.5.0",
-    "@earendil-works/pi-durable": "^1.5.0",
+    "@earendil-works/pi-durable": "^1.9.1",
     "@earendil-works/pi-schema": "^1.5.0",
     "@modelcontextprotocol/sdk": "^1.32.2",
     "yaml": "^2.9.1",
